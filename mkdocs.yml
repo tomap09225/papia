@@ -1,0 +1,31 @@
+site_name: PapIA
+
+nav:
+  - Accueil: index.md
+  - Theme:
+    - L’IA dans les entreprises : theme/IA_dans_les_entreprises.md
+    - Accélérateur IA : theme/Accelerateurs_IA.md
+    - IA Locale : theme/IA_Locale.md
+    - Capacité des machines : theme/Capacite_machine.md
+    - L'IA et les photos/images : theme/IA_Images_Photos.md
+    - Canva : theme/canva.md
+    - Nanobana : theme/nanobanana.md
+    - Openart : theme/openart.md
+    - Souriez on veille sur vous : theme/Souriez_on_veille_sur_vous.md
+  - Documentation:
+    - Sites d’information et de veille sur l’IA : documentation/Sites_information_veille_IA.md
+    - Documentation sur l’IA : documentation/Documentation_sur_l_IA.md
+    - Formations à l’IA : documentation/Formations_IA.md
+    - L’IA dans les médias : documentation/IA_dans_les_media.md
+    - Les réseaux de neurones : documentation/Reseaux_de_neurones.md
+    - Lexiques sur l’IA : documentation/Lexiques_IA.md
+  - Annexe:
+    - Tutoriaux MarkDown : annexe/Tutoriaux_MarkDown.md
+    
+theme:
+  name: readthedocs
+  custom_dir : overrides
+  highlightjs: true
+  hljs_languages:
+    - yaml
+    - rust
