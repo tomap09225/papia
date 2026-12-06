@@ -27,14 +27,14 @@ Faire tourner des modèles en local sur sa machine. (PC ou serveur)
         - Bandwidth : 168.3 GB/s
         - vitesse : 1753 MHz
 **[Guide d'utilisation du P52](https://download.lenovo.com/pccbbs/mobiles_pdf/p52_ug_fr.pdf) :**
-{%pdf https://download.lenovo.com/pccbbs/mobiles_pdf/p52_ug_fr.pdf%}
+
 
 &nbsp;  
 ## Ressources
 
 ### L'accélérateur - Kit IA locale
 
-*https://lm.laccelerateuria.com/kit-ia-locale/bUsMBCGniPXbjaqNAT3rhE-D*  
+*[https://lm.laccelerateuria.com/kit-ia-locale/bUsMBCGniPXbjaqNAT3rhE-D](https://lm.laccelerateuria.com/kit-ia-locale/bUsMBCGniPXbjaqNAT3rhE-D)  
 - [x] Inscription  
 - [x] Récupération des pdf
 
@@ -49,12 +49,12 @@ Faire tourner des modèles en local sur sa machine. (PC ou serveur)
 ### Double Slash - Podcast de dévelloppeurs web
 
 Des geeks qui vulgarisent assez bien !
-- *https://double-slash.dev/*
+- [https://double-slash.dev/](https://double-slash.dev/)
 Page principale
 
-- *https://double-slash.dev/articles/ia-local/*
+- [https://double-slash.dev/articles/ia-local/](https://double-slash.dev/articles/ia-local/)
 Article : Faire tourner une IA en local : outils, modèles et configuration matérielle
-- *https://www.youtube.com/watch?v=bItXp5CWpjs*
+- [https://www.youtube.com/watch?v=bItXp5CWpjs](https://www.youtube.com/watch?v=bItXp5CWpjs)
 Vidéo
 <iframe width="560" height="315" src="https://www.youtube.com/embed/bItXp5CWpjs?si=TrV3e2fVvWR54lJT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
