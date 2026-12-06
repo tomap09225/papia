@@ -4,7 +4,7 @@
 
 Ce repo github pour générer un site statique, utilisant "mkdocs" avec le thème "Read The Docs".
 
-> [!information]
+> [!NOTE]
 > Un méthode pleine de pédagogie ...
 > - Une acculturation au MarkDown a été initiée grâce au thème de l'IA.
 > L'idée fameuse de centraliser ça de manière moderne / cohérente.

@@ -26,7 +26,7 @@ Faire tourner des modèles en local sur sa machine. (PC ou serveur)
         - Memory Bus : 192 bit
         - Bandwidth : 168.3 GB/s
         - vitesse : 1753 MHz
-**[Guide d'utilisation du P52](https://download.lenovo.com/pccbbs/mobiles_pdf/p52_ug_fr.pdf) :**
+**[Guide d'utilisation du P52](https://download.lenovo.com/pccbbs/mobiles_pdf/p52_ug_fr.pdf)**
 
 
 &nbsp;  
