@@ -27,7 +27,7 @@ Faire tourner des modèles en local sur sa machine. (PC ou serveur)
         - Bandwidth : 168.3 GB/s
         - vitesse : 1753 MHz
 **[Guide d'utilisation du P52](https://download.lenovo.com/pccbbs/mobiles_pdf/p52_ug_fr.pdf) :**
-{%pdf https://download.lenovo.com/pccbbs/mobiles_pdf/p52_ug_fr.pdf%}
+https://download.lenovo.com/pccbbs/mobiles_pdf/p52_ug_fr
 
 &nbsp;  
 
