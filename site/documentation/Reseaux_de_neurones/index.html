@@ -52,43 +52,61 @@
               <ul>
                   <li class="toctree-l1"><a class="reference internal" href="../../theme/IA_dans_les_entreprises/">L’IA dans les entreprises</a>
                   </li>
-                  <li class="toctree-l1"><a class="reference internal" href="../../theme/Accelerateurs_IA/">Accélérateur IA</a>
+                  <li class="toctree-l1"><a class="reference internal" href="../../theme/Accelerateurs_IA/">Accélérateurs IA</a>
                   </li>
-                  <li class="toctree-l1"><a class="reference internal" href="../../theme/IA_Locale/">IA Locale</a>
+                  <li class="toctree-l1"><a class="reference internal" href="../../theme/IA_locale/">IA Locale</a>
                   </li>
-                  <li class="toctree-l1"><a class="reference internal" href="../../theme/Capacite_machine/">Capacité des machines</a>
+                  <li class="toctree-l1"><a class="reference internal" href="../../theme/IA_agentique/">IA Agentique</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../theme/Capacite_machines/">Capacité des machines</a>
                   </li>
                   <li class="toctree-l1"><a class="reference internal" href="../../theme/IA_Images_Photos/">L'IA et les photos/images</a>
-                  </li>
-                  <li class="toctree-l1"><a class="reference internal" href="../../theme/canva/">Canva</a>
                   </li>
                   <li class="toctree-l1"><a class="reference internal" href="../../theme/nanobanana/">Nanobana</a>
                   </li>
                   <li class="toctree-l1"><a class="reference internal" href="../../theme/openart/">Openart</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../theme/canva/">Canva</a>
                   </li>
                   <li class="toctree-l1"><a class="reference internal" href="../../theme/Souriez_on_veille_sur_vous/">Souriez on veille sur vous</a>
                   </li>
               </ul>
               <p class="caption"><span class="caption-text">Documentation</span></p>
               <ul class="current">
-                  <li class="toctree-l1"><a class="reference internal" href="../Sites_information_veille_IA/">Sites d’information et de veille sur l’IA</a>
+                  <li class="toctree-l1"><a class="reference internal" href="../Sites_d_information_et_de_veille_sur_l_IA/">Sites d’information et de veille sur l’IA</a>
                   </li>
                   <li class="toctree-l1"><a class="reference internal" href="../Documentation_sur_l_IA/">Documentation sur l’IA</a>
                   </li>
                   <li class="toctree-l1"><a class="reference internal" href="../Formations_IA/">Formations à l’IA</a>
                   </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../initiezvous/">Objectif IA, initiez-vous à l’IA</a>
+                  </li>
                   <li class="toctree-l1"><a class="reference internal" href="../IA_dans_les_media/">L’IA dans les médias</a>
                   </li>
                   <li class="toctree-l1 current"><a class="reference internal current" href="#">Les réseaux de neurones</a>
     <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#les-technologies-du-deep-learning">Les technologies du deep learning</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#cuda">Cuda</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#cudnn">cuDNN</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#pytorch">PyTorch</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#tensorflow">TensorFlow</a>
+    </li>
+        </ul>
+    </li>
     </ul>
                   </li>
-                  <li class="toctree-l1"><a class="reference internal" href="../Lexiques_IA/">Lexiques sur l’IA</a>
+                  <li class="toctree-l1"><a class="reference internal" href="../Lexiques_sur_l_IA/">Lexiques sur l’IA</a>
                   </li>
               </ul>
               <p class="caption"><span class="caption-text">Annexe</span></p>
               <ul>
                   <li class="toctree-l1"><a class="reference internal" href="../../annexe/Tutoriaux_MarkDown/">Tutoriaux MarkDown</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../../annexe/Presentation_de_Markdown/">Presentation de Markdown</a>
                   </li>
               </ul>
       </div>
@@ -116,6 +134,7 @@
             <div class="section" itemprop="articleBody">
               
                 <h1 id="reseaux-de-neurones">Réseaux de neurones</h1>
+<p><img alt="" src="../../img/cerveau.jpg" /></p>
 <p>Un petit asssortiment d'articles sur les réseaux de neurones (lecture progressive)</p>
 <ul>
 <li>
@@ -136,10 +155,41 @@
 </li>
 <li>
 <p><em>https://fr.wikipedia.org/wiki/Réseau_de_neurones_artificiels</em>
-  Tour d'horizon assez complet (c'est Wikipédia !)
-&nbsp;</p>
+  Tour d'horizon assez complet (c'est Wikipédia !)</p>
 </li>
 </ul>
+<h2 id="les-technologies-du-deep-learning">Les technologies du deep learning</h2>
+<h3 id="cuda">Cuda</h3>
+<p>CUDA (<em>Compute Unified Device Architecture</em>) est une plate-forme de calcul parallèle et un modèle de programmation développés par NVIDIA depuis 2007 pour ses cartes graphiques (GPU) GeForce 8.
+Un GPU moderne embarque plusieurs milliers de cœurs conçus pour exécuter des opérations simultanément. Cette architecture est parfaitement adaptée aux opérations matricielles qui constituent l'essentiel des calculs en deep learning.</p>
+<p>Concrètement, CUDA permet :
+. de paralléliser massivement les calculs,
+. d'accéder directement à la mémoire GPU (VRAM),
+. d'utiliser des bibliothèques optimisées : <em>cuBLAS</em> pour l'algèbre linéaire, ou <em>cuDNN</em> pour les réseaux de neurones.
+- <em>https://blent.ai/blog/a/cuda-tout-savoir</em>
+- <em>https://www.lenovo.com/fr/fr/glossary/what-is-the-cuba-toolkit/</em>
+- <em>https://fr.wikipedia.org/wiki/Compute_Unified_Device_Architecture</em></p>
+<h3 id="cudnn">cuDNN</h3>
+<p>cuDNN est la bibliothèque d'apprentissage profond de NVIDIA.
+PyTorch et TensorFlow s'appuient sur elle pour accélérer les convolutions et les autres briques des réseaux neuronaux.
+- <em>https://developer.nvidia.com/cuda/cuda-x-libraries/cudnn</em></p>
+<h3 id="pytorch">PyTorch</h3>
+<p>PyTorch est une bibliothèque logicielle d'apprentissage automatique développée en Python et qui s'appuie sur la bibliothèque de machine learning (ML) Torch développée par Meta.</p>
+<p>PyTorch permet notamment de manipuler des tenseurs (tableaux multidimensionnels, supports de graphes et de réseaux) qui peuvent être supportés par des GPU sous plateforme CUDA-cuDNN, et exploiter ainsi pleinement le parallélisme offert par les GPU.</p>
+<p>Ce framework PyTorch est aujourd’hui open source. Il est gouverné par la PyTorch Foundation.
+Il est utilisé par les plus grandes entreprises comme Meta, IBM et Tesla. 
+- <em>https://www.nexa.fr/blog/pytorch-tout-savoir-sur-ce-logiciel-open-source</em>
+- <em>https://www.ibm.com/fr-fr/think/topics/pytorch</em>
+- <em>https://fr.wikipedia.org/wiki/PyTorch</em></p>
+<h3 id="tensorflow">TensorFlow</h3>
+<p>TensorFlow est un autre framework de Deep Learning, très utilisé par les développeurs.
+Il a été créé par Google et est devenu open source en 2015.
+Il possède de nombreuses fonctionnalités.
+Il repose sur l’utilisation de tenseurs et de différents modes d’exécution dans lesquels des opérations mathématiques sont effectuées.
+- <em>https://www.tensorflow.org/learn?hl=fr</em>
+- <em>https://www.ionos.fr/digitalguide/sites-internet/developpement-web/tensorflow/</em>
+- <em>https://fr.wikipedia.org/wiki/TensorFlow</em></p>
+<p>&nbsp;</p>
 <div style="
   background-color: #eef3f8;
   color: #062;
@@ -149,19 +199,12 @@
 ">
     Manuel Samualides, Paul Bourret & co (CERT-DTIM) ont travaillé sur les réseaux de neurones à partir de <b>1988</b>.
 </div>
-
-<p>&nbsp;
-<font size="-2"><em>
-<a href ="https://hedgedoc.formationgeomatique.fr/QKsq1YsNSfa6EFSeSO2AQQ" target="_self">⭡ Sommaire</a>&nbsp;|&nbsp;<a href ="https://hedgedoc.formationgeomatique.fr/
-hH5NogXKRgWmjZrdeYYvzg" target="_self">⭠ Précédent</a>&nbsp;|&nbsp;<a href ="https://hedgedoc.formationgeomatique.fr/
-Z6z2y9uhQ9qXlmmX5URACQ" target="_self">Suivant →</a>
-</em></font> </p>
               
             </div>
           </div><footer>
     <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
         <a href="../IA_dans_les_media/" class="btn btn-neutral float-left" title="L’IA dans les médias"><span class="icon icon-circle-arrow-left"></span> Previous</a>
-        <a href="../Lexiques_IA/" class="btn btn-neutral float-right" title="Lexiques sur l’IA">Next <span class="icon icon-circle-arrow-right"></span></a>
+        <a href="../Lexiques_sur_l_IA/" class="btn btn-neutral float-right" title="Lexiques sur l’IA">Next <span class="icon icon-circle-arrow-right"></span></a>
     </div>
 
   <hr/>
@@ -187,7 +230,7 @@ Z6z2y9uhQ9qXlmmX5URACQ" target="_self">Suivant →</a>
       <span><a href="../IA_dans_les_media/" style="color: #fcfcfc">&laquo; Previous</a></span>
     
     
-      <span><a href="../Lexiques_IA/" style="color: #fcfcfc">Next &raquo;</a></span>
+      <span><a href="../Lexiques_sur_l_IA/" style="color: #fcfcfc">Next &raquo;</a></span>
     
   </span>
 </div>

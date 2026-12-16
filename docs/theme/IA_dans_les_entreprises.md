@@ -15,9 +15,4 @@
 ## Formations :
 * [https://www.elastic.co/fr/](https://www.elastic.co/fr/)
   Intelligence artificielle : des aides et des formations pour l'intégrer dans votre entreprise
-&nbsp;  
 
-<font size="-2"><em>
-<a href ="https://hedgedoc.formationgeomatique.fr/QKsq1YsNSfa6EFSeSO2AQQ" target="_self">⭡ Sommaire</a>&nbsp;|&nbsp;<a href ="https://hedgedoc.formationgeomatique.fr/
-ppQeV6-BQj6QXiaH_s5Smw" target="_self">Suivant →</a>
-</em></font>

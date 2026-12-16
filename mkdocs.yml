@@ -4,23 +4,26 @@ nav:
   - Accueil: index.md
   - Theme:
     - L’IA dans les entreprises : theme/IA_dans_les_entreprises.md
-    - Accélérateur IA : theme/Accelerateurs_IA.md
-    - IA Locale : theme/IA_Locale.md
-    - Capacité des machines : theme/Capacite_machine.md
+    - Accélérateurs IA : theme/Accelerateurs_IA.md
+    - IA Locale : theme/IA_locale.md
+    - IA Agentique : theme/IA_agentique.md
+    - Capacité des machines : theme/Capacite_machines.md
     - L'IA et les photos/images : theme/IA_Images_Photos.md
-    - Canva : theme/canva.md
     - Nanobana : theme/nanobanana.md
     - Openart : theme/openart.md
+    - Canva : theme/canva.md
     - Souriez on veille sur vous : theme/Souriez_on_veille_sur_vous.md
   - Documentation:
-    - Sites d’information et de veille sur l’IA : documentation/Sites_information_veille_IA.md
+    - Sites d’information et de veille sur l’IA : documentation/Sites_d_information_et_de_veille_sur_l_IA.md
     - Documentation sur l’IA : documentation/Documentation_sur_l_IA.md
     - Formations à l’IA : documentation/Formations_IA.md
+    - Objectif IA, initiez-vous à l’IA : documentation/initiezvous.md
     - L’IA dans les médias : documentation/IA_dans_les_media.md
     - Les réseaux de neurones : documentation/Reseaux_de_neurones.md
-    - Lexiques sur l’IA : documentation/Lexiques_IA.md
+    - Lexiques sur l’IA : documentation/Lexiques_sur_l_IA.md
   - Annexe:
     - Tutoriaux MarkDown : annexe/Tutoriaux_MarkDown.md
+    - Presentation de Markdown : annexe/Presentation_de_Markdown.md
     
 theme:
   name: readthedocs

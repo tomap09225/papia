@@ -10,14 +10,7 @@ Quelques sites qui donnent des tutoriaux et manuels d'utilisation intéressants 
 - [MarkDown par *Programming Historian*](https://programminghistorian.org/fr/lecons/debuter-avec-markdown)   
 
 Plus :
-- <a href ="https://hedgedoc.formationgeomatique.fr/02acmvuUQ-K7l1HTuZryAg" target="_self">Une petite présentation de MarkDown</a> en local.  
+- <a href ="./Presentation_de_Markdown" target="_self">Une petite présentation de MarkDown</a> en local.  
 
 Et bien sûr : [*Wikipédia*](https://fr.wikipedia.org/wiki/Markdown)&nbsp;&nbsp;![](https://hedgedoc.formationgeomatique.fr/uploads/309a471b-9d24-4224-a6ba-e00659410f89.jpg)
 
-&nbsp;  
-&nbsp;  
-
-
-<font size="-2"><em>
-<a href ="https://hedgedoc.formationgeomatique.fr/QKsq1YsNSfa6EFSeSO2AQQ" target="_self">⭡ Sommaire</a>&nbsp;|&nbsp;<a href ="https://hedgedoc.formationgeomatique.fr/Z6z2y9uhQ9qXlmmX5URACQ" target="_self">⭠ Précédent</a>
-</em></font> 

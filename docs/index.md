@@ -11,7 +11,8 @@ Doc partagée par Toma et Papy (et éventuellement d'autres participants).
 ## **Thèmes**  
 ├── [L’IA dans les entreprises](theme/IA_dans_les_entreprises.md)  
 ├── [Accélérateur IA](theme/Accelerateurs_IA.md)  
-├── [IA locale](theme/IA_Locale.md)  
+├── [IA locale](theme/IA_locale.md)  
+├── [IA agentique](theme/IA_agentique.md)  
 ├── [Capacité des machines](theme/Capacite_machine.md)  
 ├── [L'IA et les Images/Photos](theme/IA_Images_Photos.md)  
 │ &emsp; &nbsp;├── [Nano Banana](theme/nanobanana.md)  
@@ -30,10 +31,5 @@ Doc partagée par Toma et Papy (et éventuellement d'autres participants).
 
 ## **Annexe**
 └── [Tutoriaux MarkDown](annexe/Tutoriaux_MarkDown.md)  
-&emsp;&emsp;&emsp;└── Une présentation de MarkDown  
+&emsp;&emsp;&emsp;└── [Une présentation de MarkDown](annexe/Presentation_de_MarkDown)
 
-
-&nbsp;  
-<font size="-2"><em>
-[← Sommaire](index.md)
-</em></font>

@@ -20,9 +20,3 @@ Ce terme a plusieurs sens. Ce peut être :
     * [https://acemagic.fr/blogs/buying-guide/ia-locale-expliqu-e](https://acemagic.fr/blogs/buying-guide/ia-locale-expliqu-e)  
     IA locale expliquée : pourquoi les PC IA comme NVIDIA DGX Spark transforment  
  &nbsp;  
- 
-<font size="-2"><em>
-<a href ="https://hedgedoc.formationgeomatique.fr/QKsq1YsNSfa6EFSeSO2AQQ" target="_self">⭡ Sommaire</a>&nbsp;|&nbsp;<a href ="https://hedgedoc.formationgeomatique.fr/
-0LhdKUZ5SfC-SIf0MQnjAg" target="_self">⭠ Précédent</a>&nbsp;|&nbsp;<a href ="https://hedgedoc.formationgeomatique.fr/
-M8QYaH_qSjGVK5ThcMu0zA" target="_self">Suivant →</a>
-</em></font> 

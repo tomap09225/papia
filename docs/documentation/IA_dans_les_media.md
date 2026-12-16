@@ -36,11 +36,3 @@ Le dessous des cartes :
 Intelligence artificielle : une compétition mondiale.  
 *Émission du 14/11/2025* &nbsp;12:07
 *https://www.arte.tv/fr/videos/125533-006-A/le-dessous-des-cartes/*
-
-&nbsp;  
-
-<font size="-2"><em>
-<a href ="https://hedgedoc.formationgeomatique.fr/QKsq1YsNSfa6EFSeSO2AQQ" target="_self">⭡ Sommaire</a>&nbsp;|<a href ="https://hedgedoc.formationgeomatique.fr/
-D2F7JyIzQV-zf-TzqQ9xBg" target="_self">⭠ Précédent</a>&nbsp;|&nbsp;<a href ="https://hedgedoc.formationgeomatique.fr/
-EYWayLpLS2yfoV4AMWklzQ" target="_self">Suivant →</a>
-</em></font> 

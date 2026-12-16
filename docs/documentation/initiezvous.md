@@ -25,7 +25,3 @@ Entrez au cœur d'un projet d'intelligence artificielle
 Pour conclure
   1 Allez plus loin sur le sujet de l'intelligence artificielle
   
- &nbsp;  
-<font size="-2"><em>
-<a href ="https://hedgedoc.formationgeomatique.fr/QKsq1YsNSfa6EFSeSO2AQQ" target="_self">⭡⭡ Sommaire</a> <a href ="https://hedgedoc.formationgeomatique.fr/D2F7JyIzQV-zf-TzqQ9xBg" target="_self">⭡ Retour Formation à l'IA</a>
-</em></font>
